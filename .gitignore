@@ -1,0 +1,5 @@
+sanyo_venv/
+ater_venv/
+.vscode/
+__pycache__/
+config.py
